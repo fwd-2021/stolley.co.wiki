@@ -1,4 +1,8 @@
-<!-- Enter all timestamps in HH:MM:SS (hours:minutes:seconds) format -->
+<!-- 
+
+Enter all timestamps in HH:MM:SS (hours:minutes:seconds) format!
+
+-->
 
 ## Monday, August 23
 https://youtu.be/tc2em_cn0oQ
